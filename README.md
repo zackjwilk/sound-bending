@@ -5,7 +5,6 @@
 \
 **WATCH DEMO [HERE](https://www.instagram.com/reel/DEJJdzZuyFT/?next=%2F)**
 
----
 ## Setup
 Clone the repository:
 
